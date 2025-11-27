@@ -1,0 +1,32 @@
+# Ambiente virtual
+venv/
+.env/
+.env*/ 
+.venv/
+ENV/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Cache adicional
+.pcache/
+cache/
+.python_cache/
+
+# VS Code
+.vscode/
+
+# pip-build
+pip-wheel-metadata/
+
+# Arquivos de logs
+*.log
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
