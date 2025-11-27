@@ -1,0 +1,7 @@
+fastapi
+uvicorn # Versão mais recente
+pydantic
+pandas
+scikit-learn
+requests
+python-dotenv
